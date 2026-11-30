@@ -1,0 +1,7 @@
+{"question":"How many days of annual leave do full-time employees receive?","answerable":true,"expected_doc":"leave-policy.md"}
+{"question":"How far in advance should I request leave?","answerable":true,"expected_doc":"leave-policy.md"}
+{"question":"When must I submit an expense claim?","answerable":true,"expected_doc":"expenses.md"}
+{"question":"What approval is needed for a $300 expense?","answerable":true,"expected_doc":"expenses.md"}
+{"question":"Is MFA required for company accounts?","answerable":true,"expected_doc":"security.md"}
+{"question":"How do I report a phishing email?","answerable":true,"expected_doc":"security.md"}
+{"question":"How do I build a spaceship?","answerable":false}
